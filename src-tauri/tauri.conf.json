@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "NasrAlgo",
+  "version": "0.1.0",
+  "identifier": "ma.nasralgo.ide",
+  "build": { "frontendDist": "../frontend/dist", "devUrl": "http://127.0.0.1:5173", "beforeDevCommand": "npm --prefix ../frontend run dev" },
+  "app": { "windows": [{ "title": "NasrAlgo — Algorithmique pour le Tronc Commun", "width": 1200, "height": 760, "minWidth": 900, "minHeight": 600, "resizable": true }] },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico", "icons/icon.png"], "externalBin": ["binaries/nasralgo-api"], "shortDescription": "IDE d'algorithmique pour le Tronc Commun", "windows": { "nsis": { "installMode": "perMachine" } } }
+}

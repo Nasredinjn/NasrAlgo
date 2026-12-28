@@ -1,0 +1,9 @@
+// Reference grammar: the parser keeps line-oriented source locations for teaching errors.
+start: program
+program: "Algorithme" NAME declarations "Début" statement* "Fin"
+declarations: ("Variables" declaration*)?
+declaration: NAME ("," NAME)* ":" TYPE
+TYPE: "Entier"|"Réel"|"Booléen"|"Chaîne"|"Caractère"
+NAME: /[a-zA-Z_][a-zA-Z0-9_]*/
+%import common.WS
+%ignore WS

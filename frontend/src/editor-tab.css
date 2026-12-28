@@ -1,0 +1,4 @@
+.editor::before,
+.editor::after {
+  display: none;
+}

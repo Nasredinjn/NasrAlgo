@@ -1,0 +1,13 @@
+/* Dark operator bar and header controls. */
+.dark{grid-template-rows:48px 68px 1fr var(--console-height,218px) 25px!important}
+.dark .symbols{min-height:58px;align-items:stretch;gap:0!important;overflow-x:auto}
+.dark .operator-group{display:flex;flex-wrap:wrap;align-content:center;gap:0;padding:1px 16px 1px 0;margin-right:16px;border-right:1px solid var(--border)}
+.dark .operator-group small{flex-basis:100%;margin:0 0 5px;font-size:11px;font-weight:750;letter-spacing:.025em}
+.dark .operator-group.numeric small{color:#60a5fa}.dark .operator-group.comparison small{color:#c084fc}.dark .operator-group.logical small{color:#fb923c}.dark .operator-group.assignment small{color:#2dd4bf}
+.dark .symbols button{min-width:34px;height:29px;margin-right:5px;padding:3px 8px;border-radius:5px;background:#202b3b;color:#dbeafe;border-color:#43546a;font-size:14px;font-weight:600}
+.dark .symbols button:hover{background:#293b4d;border-color:#2dd4bf;color:#fff}.dark .symbols button:active{background:#0f4f4c;transform:translateY(1px)}
+.dark .symbols>span{align-self:center;white-space:nowrap}
+.screen-title b{font-size:0}.screen-title b::after{content:"\00C9 cran";font-size:14px}
+@media(max-width:1050px){.dark .operator-group{padding-right:10px;margin-right:10px}.dark .operator-group small{font-size:10px}}
+body,main{overflow:hidden}
+.symbols>span{display:none}

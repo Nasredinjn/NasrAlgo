@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Rust / Tauri build outputs
+src-tauri/target/
+src-tauri/binaries/*.exe
+
+# Local data and logs
+*.db
+*.db-journal
+*.log
+build/
+dist/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

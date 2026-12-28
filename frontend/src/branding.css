@@ -1,0 +1,19 @@
+/* Brand in the header uses the same artwork as the desktop application icon. */
+header .brand{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-right:18px;
+  white-space:nowrap;
+  font-size:16px;
+}
+header .brand::before, header .brand::after{content:none}
+header .brand img{width:28px;height:28px;flex:0 0 auto}
+header .brand .brand-name{display:inline;color:var(--teal);font:700 16px Inter,"Segoe UI",Arial,sans-serif}
+header .brand .brand-tagline{display:inline;color:var(--muted);font:500 11px Inter,"Segoe UI",Arial,sans-serif}
+header .theme-toggle{min-width:30px;justify-content:center;padding:5px 7px;border:1px solid var(--border);border-radius:5px}
+header .theme-toggle svg{display:block;width:16px;height:16px}
+header .theme-toggle::after{content:none}
+header .theme-toggle:hover{border-color:var(--teal)}
+
+@media(max-width:900px){header .brand .brand-tagline{display:none}}

@@ -1,0 +1,19 @@
+.mode-button { border: 1px solid #64748b; }
+.evaluation-panel { border: 0; border-radius: 8px; max-width: 390px; color: #172033; }
+.evaluation-panel::backdrop { background: rgb(15 23 42 / .55); }
+.evaluation-panel label { display: flex; margin: 9px 0; cursor: pointer; }
+.evaluation-panel label input { margin-right: 8px; }
+.evaluation-mode .error { color: #b91c1c; }
+.evaluation-banner { display:flex; align-items:center; gap:18px; padding:9px 16px; color:#fff; background:#0f766e; }
+.evaluation-banner .evaluation-clock { margin-left:auto; font-weight:700; font-variant-numeric:tabular-nums; }
+.evaluation-banner button { color:#0f172a; background:#fff; font-weight:700; }
+.student-evaluation-banner { flex:0 0 auto; margin-left:auto; box-sizing:border-box; min-height:30px; padding:4px 9px; gap:10px; white-space:nowrap; border-radius:5px; }
+.student-evaluation-banner .evaluation-clock { margin-left:0; }
+.student-evaluation-banner .submit-assessment { min-height:24px; padding:3px 8px; }
+.student-evaluation-banner.time-warning { background:#b45309; }
+.student-evaluation-banner .save-state { font-size:.85em; }
+.evaluation-choice { display:grid; gap:7px; border:1px solid #dbe4ee; border-radius:6px; padding:12px; margin:10px 0; }
+.evaluation-choice p { margin:0; }
+.evaluation-choice button { justify-self:start; }
+.evaluation-panel form { display:grid; gap:10px; }
+.evaluation-panel select,.evaluation-panel input { width:100%; box-sizing:border-box; padding:8px; }

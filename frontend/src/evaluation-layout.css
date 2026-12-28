@@ -1,0 +1,9 @@
+html,body,#root{height:100%;overflow:hidden}
+main{height:100dvh;min-height:0;overflow:hidden}
+.student-evaluation-banner{flex:0 1 auto;margin-left:auto;padding:3px 7px;gap:0;color:inherit;background:transparent;border:1px solid color-mix(in srgb,currentColor 18%,transparent);border-radius:4px}
+.student-evaluation-banner>*{display:inline-flex;align-items:center;min-height:22px;padding:0 8px;font-size:12px}.student-evaluation-banner>*+*{border-left:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.student-evaluation-banner>b{max-width:180px;overflow:hidden;text-overflow:ellipsis}.student-evaluation-banner .save-state{color:#16a34a}.student-evaluation-banner.time-warning{background:transparent}.student-evaluation-banner.time-warning .evaluation-clock{color:#d97706}
+body.evaluation-locked .symbols>.operator-group button,body.evaluation-locked header button:not(.teacher-access),body.evaluation-locked header label{pointer-events:none;opacity:.48}
+.export-actions>a{display:none}
+@media(max-width:1050px){.student-evaluation-banner>b{max-width:110px}.student-evaluation-banner>span:first-of-type{display:none}.symbols{gap:2px;padding-inline:8px}}
+@media(max-width:760px){.student-evaluation-banner{position:absolute;right:8px;top:38px;z-index:4;background:var(--panel,#fff)}.student-evaluation-banner>b{max-width:90px}.student-evaluation-banner>span:nth-of-type(2){display:none}.symbols{position:relative}}
